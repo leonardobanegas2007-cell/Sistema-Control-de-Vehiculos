@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Control de Vehículos</title>
+
+    <script src="renderer.js" defer></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Sistema de Control de Vehículos</h1>
+
+        <div class="formulario">
+
+            <div>
+                <label>Código:</label>
+                <input type="text" id="codigo">
+            </div>
+
+            <div>
+                <label>Marca:</label>
+                <input type="text" id="marca">
+            </div>
+
+            <div>
+                <label>Modelo:</label>
+                <input type="text" id="modelo">
+            </div>
+
+            <div>
+                <label>Año:</label>
+                <input type="number" id="anio">
+            </div>
+
+            <div>
+                <label>Precio:</label>
+                <input type="number" id="precio">
+            </div>
+
+        </div>
+
+        <div class="botones">
+
+            <button id="btnGuardar">Guardar Vehículo</button>
+            <button id="btnLimpiar">Limpiar</button>
+
+
+        </div>
+
+        <h2>Listado de Vehículos</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>No.</th>
+                    <th>Código</th>
+                    <th>Marca</th>
+                    <th>Modelo</th>
+                    <th>Año</th>
+                    <th>Precio</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody id="tablaVehiculos"></tbody>
+
+        </table>
+
+        <div class="resumen">
+
+            <h2>
+                Vehículos registrados:
+                <span id="totalVehiculos">0</span>
+            </h2>
+
+            <h2>
+                Valor total del inventario:
+                L. <span id="valorInventario">0.00</span>
+            </h2>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
