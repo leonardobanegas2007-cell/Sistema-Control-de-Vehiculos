@@ -3,7 +3,6 @@ let indiceEditar = -1;
 
 const btnGuardar = document.getElementById("btnGuardar");
 const btnLimpiar = document.getElementById("btnLimpiar");
-const btnReporte = document.getElementById("btnReporte");
 
 btnGuardar.addEventListener("click", () => {
 
